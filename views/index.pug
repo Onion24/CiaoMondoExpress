@@ -1,0 +1,25 @@
+doctype html
+
+html
+
+  head
+
+    title Form
+
+  body
+
+    h1 Inserisci i dati
+
+    form(action="/benvenuto" method="POST")
+
+      label Nome:
+      input(type="text" name="nome" required)
+
+      br
+
+      label Cognome:
+      input(type="text" name="cognome" required)
+
+      br
+
+      button(type="submit") Invia
